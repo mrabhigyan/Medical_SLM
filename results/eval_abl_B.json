@@ -1,0 +1,23 @@
+{
+  "run": "abl_B",
+  "ckpt": "checkpoints/abl_B/ckpt_last.pt",
+  "step": 7629,
+  "tokens_trained": 249987072,
+  "results": {
+    "val_abstracts": {
+      "loss": 2.9850112402278137,
+      "perplexity": 19.786724642413052,
+      "tokens_scored": 1440768
+    },
+    "val_papers": {
+      "loss": 2.9830515132077493,
+      "perplexity": 19.74798603443919,
+      "tokens_scored": 5992448
+    },
+    "test_papers": {
+      "loss": 3.0158723976760347,
+      "perplexity": 20.406886097200235,
+      "tokens_scored": 15347712
+    }
+  }
+}

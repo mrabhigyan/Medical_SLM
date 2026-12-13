@@ -1,0 +1,30 @@
+{
+  "vocab_size": 16384,
+  "dtype": "uint16",
+  "eot_id": 0,
+  "tokenizer_sha256": "238daf9bf4ff1e2dff3d9c780128c7ce47d251ea07697baa8e952f94975b494d",
+  "files": {
+    "train.bin": {
+      "documents": 1097966,
+      "tokens": 903737981,
+      "bytes": 1807475962,
+      "sha256": "097ceb342e5d8b8018033436cc64586e01271c774c42657976f4f022f118eeba"
+    },
+    "val_abstracts.bin": {
+      "documents": 5050,
+      "tokens": 1441241,
+      "bytes": 2882482,
+      "sha256": "5604ec3c7f9f72a20111275e470d398fdb09a976062be858bc9c072a2531fb79"
+    },
+    "val_papers.bin": {
+      "documents": 858,
+      "tokens": 5992948,
+      "bytes": 11985896,
+      "sha256": "03b2393a1cdbefccbee383ddeb02ab9f4e19c59f390b8804383f69d68215456b"
+    },
+    "val.bin": {
+      "tokens": 7434189,
+      "sha256": "14b248cebb1628242e64ad20d21c60fe59137c49043135ef5747913e4c37d298"
+    }
+  }
+}

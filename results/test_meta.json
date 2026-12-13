@@ -1,0 +1,24 @@
+{
+  "source": "common-pile/pubmed_filtered",
+  "shards": [
+    0,
+    3,
+    6,
+    9,
+    12,
+    15
+  ],
+  "bytes_downloaded": 384000000,
+  "papers_kept": 2003,
+  "tokens": 15347983,
+  "characters": 65750266,
+  "counts": {
+    "new_papers": 2061,
+    "dropped_latex_heavy": 28,
+    "dropped_too_short": 28,
+    "dropped_too_long": 2
+  },
+  "sha256_jsonl": "e32d42372a4d3a223c323618e6e57e79090c7e3efc76c15af2231c0e1c6dd295",
+  "sha256_bin": "0e3828d303d1b0b1babb7c7e2acfc6525a1dcc370758f060f17c435d43f3eebe",
+  "tokenizer_sha256": "238daf9bf4ff1e2dff3d9c780128c7ce47d251ea07697baa8e952f94975b494d"
+}
